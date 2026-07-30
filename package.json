@@ -1,0 +1,16 @@
+{
+  "name": "contact-form-resend-proxy",
+  "version": "1.0.0",
+  "description": "خادم وسيط بسيط لإرسال بيانات نموذج التواصل عبر Resend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
